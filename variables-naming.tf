@@ -59,3 +59,9 @@ variable "service_plan_custom_name" {
   type        = string
   default     = ""
 }
+
+variable "flex_container_custom_name" {
+  description = "Custom name of the Function App storage container. Only affects apps on Flex Consumption Plan."
+  type        = string
+  default     = "functions-flex"
+}
