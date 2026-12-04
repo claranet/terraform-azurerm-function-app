@@ -1,3 +1,25 @@
+## 9.2.0 (2026-12-04)
+
+### Features
+
+* ✨ add `flex_container_custom_name` variable 79f1830
+
+### Continuous Integration
+
+* **release:** drop semantic-release-slack-bot, the receiver posts releases f0e9c10
+
+### Miscellaneous Chores
+
+* **deps:** update dependency opentofu to v1.13.0 b6cae8d
+* **deps:** update dependency opentofu to v1.13.1 d779cb4
+* **deps:** update dependency opentofu to v1.13.10 cbdc285
+* **deps:** update dependency opentofu to v1.13.2 2dd58bb
+* **deps:** update dependency opentofu to v1.13.9 30a1832
+* **deps:** update dependency terraform-docs to v0.25.1 f28f2c7
+* **deps:** update dependency tflint to v0.65.0 27b4904
+* **deps:** update dependency tflint to v0.66.0 4e9751c
+* **deps:** update pre-commit hook crate-ci/committed to v1.1.12 d66f110
+
 ## 9.1.0 (2026-10-02)
 
 ### Features
