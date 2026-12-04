@@ -37,7 +37,7 @@ resource "azurerm_storage_blob" "package_blob" {
 resource "azurerm_storage_container" "flex_container" {
   count = local.is_linux_flex ? 1 : 0
 
-  name                  = "functions-flex"
+  name                  = var.flex_container_custom_name
   storage_account_id    = local.storage_account.id
   container_access_type = "private"
 }

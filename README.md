@@ -223,6 +223,7 @@ module "function_app_windows" {
 | diagnostic\_settings\_custom\_name | Custom name of the diagnostics settings, name will be `default` if not set. | `string` | `"default"` | no |
 | environment | Project environment. | `string` | n/a | yes |
 | extra\_tags | Extra tags to add. | `map(string)` | `{}` | no |
+| flex\_container\_custom\_name | Custom name of the Function App storage container. Only affects apps on Flex Consumption Plan. | `string` | `"functions-flex"` | no |
 | function\_app\_custom\_name | Custom name for function app. | `string` | `""` | no |
 | function\_app\_extra\_tags | Extra tags to add to Function App. | `map(string)` | `{}` | no |
 | function\_app\_name\_prefix | Function App name prefix. | `string` | `""` | no |
